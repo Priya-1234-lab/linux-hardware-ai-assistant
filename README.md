@@ -391,6 +391,8 @@ GitHub: https://github.com/Priya-1234-lab
 
 Project Repository: https://github.com/Priya-1234-lab/linux-hardware-ai-assistant
 
+Screen Recording link: https://drive.google.com/file/d/1gFYDU2UB3yLk3n0Y2EiksnPNP2jiJkWs/view?usp=sharing
+
 ---
 
 **Hardware AI Assistant – Ask questions. Inspect hardware. Get evidence-based answers.**
