@@ -393,6 +393,8 @@ Project Repository: https://github.com/Priya-1234-lab/linux-hardware-ai-assistan
 
 Screen Recording link: https://drive.google.com/file/d/1gFYDU2UB3yLk3n0Y2EiksnPNP2jiJkWs/view?usp=sharing
 
+Published link : https://linux-hardware-ai-assistant-6nqvqmqzgjlragzzfot69d.streamlit.app/?utm_source=chatgpt.com
+
 ---
 
 **Hardware AI Assistant – Ask questions. Inspect hardware. Get evidence-based answers.**
